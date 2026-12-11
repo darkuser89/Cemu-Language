@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Cemu\n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2024-11-25 09:36+0100\n"
+"PO-Revision-Date: 2025-07-10 07:22+0200\n"
 "Last-Translator: Daniel Nylander <github@danielnylander.se>\n"
 "Language-Team: \n"
 "Language: sv_SE\n"
@@ -10,14 +10,14 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.5\n"
+"X-Generator: Poedit 3.6\n"
 
 #: src/input/emulated/WiimoteController.cpp:162
 #: src/input/emulated/ProController.cpp:92
 #: src/input/emulated/ClassicController.cpp:73
 #: src/input/emulated/VPADController.cpp:384
 msgid "home"
-msgstr ""
+msgstr "hem"
 
 #: src/input/emulated/WiimoteController.cpp:166
 #: src/input/emulated/WiimoteController.cpp:174
@@ -904,7 +904,7 @@ msgstr "Handkontrollerinställningar"
 
 #: src/gui/input/settings/WiimoteControllerSettings.cpp:33
 msgid "Connected extension"
-msgstr ""
+msgstr "Ansluten utökning"
 
 #: src/gui/input/settings/WiimoteControllerSettings.cpp:36
 #: src/gui/input/settings/WiimoteControllerSettings.cpp:318
@@ -1009,11 +1009,11 @@ msgstr "Riktningsknappar"
 
 #: src/gui/input/panels/WiimoteInputPanel.cpp:43
 msgid "Pair a Wii or Wii U controller"
-msgstr "Parkoppla en Wii eller Wii U-handkontroller"
+msgstr "Parkoppla en Wii/Wii U-handkontroller"
 
 #: src/gui/input/panels/WiimoteInputPanel.cpp:51
 msgid "Extensions:"
-msgstr ""
+msgstr "Utökningar:"
 
 #: src/gui/input/panels/WiimoteInputPanel.cpp:99
 #: src/gui/input/panels/VPADInputPanel.cpp:103 src/gui/GeneralSettings2.cpp:415
@@ -1384,8 +1384,8 @@ msgstr "Plats"
 
 #: src/gui/components/wxTitleManagerList.cpp:309
 msgid ""
-"The following content will be converted to a compressed Wii U archive file (."
-"wua):"
+"The following content will be converted to a compressed Wii U archive file "
+"(.wua):"
 msgstr ""
 "Följande innehåll kommer att konverteras till en komprimerad Wii U-arkivfil "
 "(.wua):"
@@ -1782,11 +1782,11 @@ msgstr ""
 
 #: src/gui/components/wxGameList.cpp:1307
 msgid "Choose desktop entry location"
-msgstr ""
+msgstr "Välj plats för skrivbordspost"
 
 #: src/gui/components/wxGameList.cpp:1369
 msgid "Failed to save desktop entry to {}"
-msgstr ""
+msgstr "Misslyckades med att spara skrivbordsposten till {}"
 
 #: src/gui/components/wxGameList.cpp:1386
 msgid "Choose shortcut location"
@@ -2382,11 +2382,11 @@ msgstr "Varningar för &texturcache"
 
 #: src/gui/MainWindow.cpp:2226
 msgid "&Texture readback"
-msgstr ""
+msgstr "&Texturåterläsning"
 
 #: src/gui/MainWindow.cpp:2228
 msgid "&OpenGL debug output"
-msgstr ""
+msgstr "&OpenGL felsökningsutdata"
 
 #: src/gui/MainWindow.cpp:2229
 msgid "&Vulkan validation layer (slow)"
@@ -2426,7 +2426,7 @@ msgstr "E&xakta barriärer (Vulkan)"
 
 #: src/gui/MainWindow.cpp:2255
 msgid "&Audio AUX only"
-msgstr ""
+msgstr "&Endast ljud-AUX"
 
 #: src/gui/MainWindow.cpp:2259
 msgid "&Open logging window"
@@ -2690,7 +2690,7 @@ msgstr "Bikubisk"
 
 #: src/gui/GeneralSettings2.cpp:321
 msgid "Hermite"
-msgstr ""
+msgstr "Hermite"
 
 #: src/gui/GeneralSettings2.cpp:321
 msgid "Nearest Neighbor"
@@ -3014,8 +3014,8 @@ msgstr "Anslut till Pretendo Network-tjänsten"
 msgid ""
 "Connect to a custom Network Service (configured via network_services.xml)"
 msgstr ""
-"Anslut till en anpassad nätverkstjänst (konfigureras via network_services."
-"xml)"
+"Anslut till en anpassad nätverkstjänst (konfigureras via "
+"network_services.xml)"
 
 #: src/gui/GeneralSettings2.cpp:725
 msgid "Online play requirements"
@@ -3668,7 +3668,7 @@ msgstr "Ställ in CPU-emuleringsläge"
 
 #: src/gui/GameProfileWindow.cpp:66
 msgid "Thread quantum"
-msgstr ""
+msgstr "Trådkvantum"
 
 #: src/gui/GameProfileWindow.cpp:75
 msgid ""
@@ -3798,7 +3798,7 @@ msgstr "Register"
 
 #: src/gui/debugger/RegisterWindow.cpp:78
 msgid "FP view mode"
-msgstr ""
+msgstr "FP-visningsläge"
 
 #: src/gui/debugger/RegisterWindow.cpp:417
 msgid "&Zero"
@@ -4000,7 +4000,7 @@ msgstr ""
 
 #: src/audio/audioDebuggerWindow.cpp:25
 msgid "AX voice viewer"
-msgstr ""
+msgstr "AX-röstvisare"
 
 #: src/util/helpers/helpers.cpp:76 src/util/helpers/helpers.cpp:93
 msgid "Error code"
@@ -4041,6 +4041,78 @@ msgstr "Auto"
 #: src/config/CemuConfig.h:272
 msgid "many"
 msgstr "många"
+
+#~ msgid ""
+#~ "Cemu failed to write to the default mlc directory.\n"
+#~ "The path is:\n"
+#~ "{}"
+#~ msgstr ""
+#~ "Cemu misslyckades med att skriva till mlc-standardkatalogen.\n"
+#~ "Sökvägen är:\n"
+#~ "{}"
+
+#~ msgid "Toggle breakpoint"
+#~ msgstr "Växla brytpunkt"
+
+#~ msgid "Restore original instructions"
+#~ msgstr "Återställ ursprungliga instruktioner"
+
+#~ msgid "Copy address"
+#~ msgstr "Kopiera adress"
+
+#~ msgid "Copy virtual address (for IDA/Ghidra)"
+#~ msgstr "Kopiera virtuell adress (för IDA/Ghidra)"
+
+#~ msgid "Dimensions Toypad"
+#~ msgstr "Dimensions Toypad"
+
+#~ msgid "Dimensions Manager"
+#~ msgstr "Dimensions-hanterare"
+
+#~ msgid "Emulate Dimensions Toypad"
+#~ msgstr "Emulera Dimensions toypad"
+
+#~ msgid "Move"
+#~ msgstr "Flytta"
+
+#~ msgid "Load Dimensions Figure"
+#~ msgstr "Läs in Dimensions-figur"
+
+#~ msgid "Dimensions Figure Creator"
+#~ msgstr "Dimensions figurskapare"
+
+#~ msgid "Create Dimensions Figure file"
+#~ msgstr "Skapa Dimensions-figurfil"
+
+#~ msgid "Dimensions Figure Mover"
+#~ msgstr "Dimensions figurflyttare"
+
+#~ msgid "Move Here"
+#~ msgstr "Flytta hit"
+
+#~ msgid "Enable intro sound"
+#~ msgstr "Aktivera intro-ljud"
+
+#~ msgid "Play bootSound file while compiling shaders/pipelines."
+#~ msgstr "Spela upp bootSound-filen under kompilering av shaders/pipelines."
+
+#~ msgid "Receive untested updates"
+#~ msgstr "Ta emot otestade uppdateringar"
+
+#~ msgid ""
+#~ "When checking for updates, include brand new and untested releases. These "
+#~ "may contain bugs!"
+#~ msgstr ""
+#~ "När du söker efter uppdateringar, inkludera helt nya och otestade "
+#~ "utgåvor. Dessa kan innehålla buggar!"
+
+#~ msgid "toggle screen"
+#~ msgstr "växla skärm"
+
+#~ msgid ""
+#~ "Makes the \"show screen\" button toggle between the TV and gamepad screens"
+#~ msgstr ""
+#~ "Gör att \"visa skärm\"-knappen växlar mellan TV- och gamepad-skärmarna"
 
 #~ msgid "Misc"
 #~ msgstr "Övrigt"
